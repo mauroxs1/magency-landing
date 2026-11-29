@@ -102,7 +102,7 @@
     if (target) { var el = $(target); if (el) setTimeout(function () { el.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60); }
   }
   if (isOpen() || new URLSearchParams(location.search).get("perfil")) document.body.classList.remove("gated");
-  $("#skip").addEventListener("click", function () { openSite("#caminos"); });
+  $("#skip").addEventListener("click", function () { openSite("#planes"); });
   $$('a[href^="#"]').forEach(function (a) {
     a.addEventListener("click", function (e) {
       var h = a.getAttribute("href");
