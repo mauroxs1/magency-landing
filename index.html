@@ -431,6 +431,20 @@ h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em}
   .hero-grid{gap:40px}
   .hero h1 .u::after{bottom:-.12em}
 }
+/* magency. academia */
+.acad{background:var(--ink);color:#fff}
+.acad .eyebrow{background:#ffffff1a;color:#D9CFFF}
+.acad h2{color:#fff}.acad h2 em{color:#B9A8FF}
+.acad .lead{color:#C9C3DD}
+.acad-card{background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:22px;display:flex;gap:18px;align-items:center}
+.acad-card img{width:96px;flex:none;border-radius:8px;box-shadow:0 10px 30px #0006}
+.acad-card .k{font:700 11px var(--sans);letter-spacing:.1em;color:#B9A8FF;text-transform:uppercase}
+.acad-card h3{color:#fff;margin:4px 0 6px;font-size:20px}
+.acad-card s{color:#9a93b5}.acad-card b{font:900 26px var(--display)}
+.acad-card .btn{margin-top:10px;padding:10px 16px}
+.acad-foot{margin-top:20px;color:#C9C3DD}.acad-foot b{color:#fff}.acad-foot a{color:#B9A8FF;font-weight:700}
+.nav-new{background:var(--v);color:#fff;font-size:10px;padding:2px 6px;border-radius:999px;vertical-align:2px;margin-left:2px}
+@media (max-width:640px){.acad-card img{width:80px}}
 </style>
 </head>
 <body class="gated">
@@ -441,6 +455,7 @@ h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em}
     <nav class="nav-links" aria-label="Secciones">
       <a href="#planes" data-i18n="nav.plans">Planes</a>
       <a href="#servicios" data-i18n="nav.services">Servicios</a>
+      <a href="#cursos" style="color:var(--v);font-weight:800">Cursos<span class="nav-new">NUEVO</span></a>
       <a href="#clientes" data-i18n="nav.clients">Clientes</a>
       <a href="#nosotros" data-i18n="nav.about">Nosotros</a>
     </nav>
@@ -575,6 +590,35 @@ h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em}
     </div>
   </section>
 
+  <!-- MAGENCY. ACADEMIA -->
+  <section class="sec acad" id="cursos">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">magency. academia · Cursos</span>
+        <h2>¿Preferís <em>aprender a hacerlo vos</em>?</h2>
+        <p class="lead">Lo mismo que hacemos con nuestros clientes, en cursos PDF paso a paso. Descarga inmediata, pago único.</p></div>
+      <div class="extras">
+        <article class="acad-card">
+          <img src="assets/cursos/curso-instagram.jpg" alt="Portada del curso Vendé por Instagram y WhatsApp" width="96" loading="lazy">
+          <div><span class="k">Curso 1 · Ventas</span>
+          <h3>Vendé por Instagram y WhatsApp</h3>
+          <div><s>$30.000</s> <b>$20.000</b></div>
+          <a class="btn btn-v" href="https://magency-academia.vercel.app/cursos/?utm_source=magency-web&utm_medium=referral&utm_campaign=seccion-cursos&utm_content=instagram#instagram">Ver curso →</a></div>
+        </article>
+        <article class="acad-card">
+          <img src="assets/cursos/curso-claude.jpg" alt="Portada del curso Claude para tu negocio" width="96" loading="lazy">
+          <div><span class="k">Curso 2 · Inteligencia artificial</span>
+          <h3>Claude para tu negocio</h3>
+          <div><s>$30.000</s> <b>$20.000</b></div>
+          <a class="btn btn-v" href="https://magency-academia.vercel.app/cursos/?utm_source=magency-web&utm_medium=referral&utm_campaign=seccion-cursos&utm_content=claude#claude">Ver curso →</a></div>
+        </article>
+      </div>
+      <p class="acad-foot">🔥 Precio de lanzamiento hasta el 31/12 · <b>los dos cursos por $38.000</b> · <a href="https://magency-academia.vercel.app/cursos/muestra/modulo-1-gratis-instagram-whatsapp.pdf">Descargá una muestra gratis →</a></p>
+    </div>
+    <script>/* fin del precio de lanzamiento: 31/12/2026 23:59 (Argentina) */
+    if (Date.now() >= Date.parse('2027-01-01T03:00:00Z')) { document.querySelectorAll('.acad-card s').forEach(function (e) { e.remove(); }); document.querySelectorAll('.acad-card b').forEach(function (e) { e.textContent = '$30.000'; }); var f = document.querySelector('.acad-foot'); if (f) f.innerHTML = '<a href="https://magency-academia.vercel.app/cursos/muestra/modulo-1-gratis-instagram-whatsapp.pdf">Descargá una muestra gratis →</a>'; }
+    </script>
+  </section>
+
   <!-- PROCESO -->
   <section class="sec alt" id="proceso">
     <div class="wrap">
@@ -639,7 +683,7 @@ h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em}
   <div class="wrap foot">
     <img src="assets/magency-logotipo-color.svg" alt="magency. Agencia de crecimiento digital" width="160" height="48">
     <a class="corta wa" data-msg="general" href="https://wa.me/5492612180849" target="_blank" rel="noopener"><span data-i18n="corta.w">hablemos</span><svg viewBox="0 0 34 30" aria-hidden="true"><path d="M13.5 22.2 L4 28.5 L8.4 18.6 A10.5 10.5 0 1 1 13.5 22.2 Z"/></svg><span class="aside" data-i18n="corta.a">sin compromiso</span></a>
-    <nav aria-label="Pie"><a href="#planes" data-i18n="nav.plans">Planes</a><a href="#servicios" data-i18n="nav.services">Servicios</a><a href="#clientes" data-i18n="nav.clients">Clientes</a><a href="https://www.instagram.com/magency.ar/" target="_blank" rel="noopener">@magency.ar</a></nav>
+    <nav aria-label="Pie"><a href="#planes" data-i18n="nav.plans">Planes</a><a href="#servicios" data-i18n="nav.services">Servicios</a><a href="#cursos">Cursos</a><a href="#clientes" data-i18n="nav.clients">Clientes</a><a href="https://www.instagram.com/magency.ar/" target="_blank" rel="noopener">@magency.ar</a></nav>
     <span>© 2026 magency. · Mendoza, Argentina</span>
     <span class="foot-mini"><a href="privacidad.html" data-i18n="foot.privacy">Privacidad</a><a href="admin.html" rel="nofollow">admin</a></span>
   </div>
