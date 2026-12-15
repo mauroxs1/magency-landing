@@ -10,6 +10,11 @@ Rol de Claude: agente creativo / diseñador gráfico de la marca. Relanzamiento 
 - Servicios: redes, landing pages / webs institucionales, sistemas de gestión interna / automatización.
 - Nichos fuertes sugeridos: gastronomía, vino y turismo, comercios de barrio, profesionales.
 
+## Métricas y prueba social
+- **No usar la cantidad de seguidores como prueba social** (ni en posts, propuestas, landing ni casos). Mostrar resultados reales de clientes.
+- Medir rendimiento sobre la **audiencia real** (alcance, interacciones, mensajes, ventas), no sobre el total de seguidores.
+- Crecimiento solo orgánico o con publicidad segmentada a Mendoza. Nunca comprar seguidores ni recomendarlo a clientes.
+
 ## Pilares de comunicación (respetar proporciones)
 | Pilar | Qué es | % |
 |---|---|---|
